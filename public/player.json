@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://i.ibb.co.com/9m3jPc5G/shakib-al-hasan-1200g.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All_rounder",
+    "rating": 9.2,
+    "batting_style": "Left_hand bat",
+    "bowling_style": "Slow left_arm orthodox",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 2,
+    "player_image": "https://i.ibb.co.com/M5CjfcgV/383539.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "rating": 8.7,
+    "batting_style": "Left_hand bat",
+    "bowling_style": "Left_arm fast medium / cutters",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 3,
+    "player_image": "https://i.ibb.co.com/27bwhJ72/Tanzid-Hasan-1752716988286-d.webp",
+    "player_name": "Tanzid Hasan Tamim",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": 8.1,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "None",
+    "price": "BDT 4,000,000"
+  },
+  {
+    "id": 4,
+    "player_image": "https://i.ibb.co.com/d0MtF6Ym/Shoriful-Islam.jpg",
+    "player_name": "Shoriful Islam",
+    "player_country": "Bangladesh",
+    "player_role": "Pace bowler",
+    "rating": 8.4,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "Left_arm fast medium",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 5,
+    "player_image": "https://i.ibb.co.com/gMpNjxSr/image-124377-1683549522.png",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "player_role": "Opening batsman",
+    "rating": 8.9,
+    "batting_style": "Left_hand bat",
+    "bowling_style": "None",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 6,
+    "player_image": "https://i.ibb.co.com/vCWwNw6S/2021-07-23-T064306-Z-1-LYNXMPEH6-M09-C-RTROPTP-3-CRICKET-WORLDCUP-WIN-BGD-1630903251878-166227441707.webp",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "player_role": "Wicket_keeper batsman",
+    "rating": 8.8,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "None",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 7,
+    "player_image": "https://i.ibb.co.com/99Lyc077/Untitled-18.jpg",
+    "player_name": "Towhid Hridoy",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": 7.7,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "None",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 8,
+    "player_image": "https://i.ibb.co.com/Zzxc2x09/1606278207-5fbddc3fc9fa2-mehidy-hasan-miraz.jpg",
+    "player_name": "Mehidy Hasan Miraz",
+    "player_country": "Bangladesh",
+    "player_role": "All_rounder",
+    "rating": 8.5,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "Right_arm off break",
+    "price": "BDT 6,000,000"
+  },
+  {
+    "id": 9,
+    "player_image": "https://i.ibb.co.com/ZvBWyCK/323159.webp",
+    "player_name": "Afif Hossain",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": 7.9,
+    "batting_style": "Left_hand bat",
+    "bowling_style": "Right_arm off break",
+    "price": "BDT 4,000,000"
+  },
+  {
+    "id": 10,
+    "player_image": "https://i.ibb.co.com/qMcgTT0S/318618-4.webp",
+    "player_name": "Nasum Ahmed",
+    "player_country": "Bangladesh",
+    "player_role": "Spinner",
+    "rating": 7.8,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "Left_arm orthodox spin",
+    "price": "BDT 2,500,000"
+  },
+  {
+    "id": 11,
+    "player_image": "https://i.ibb.co.com/0RGpb01n/image-43648-1644422265.jpg",
+    "player_name": "Nurul Hasan Sohan",
+    "player_country": "Bangladesh",
+    "player_role": "Wicket_keeper batsman",
+    "rating": 8.0,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "None",
+    "price": "BDT 4,000,000"
+  },
+  {
+    "id": 12,
+    "player_image": "https://i.ibb.co.com/BHZRJNGZ/GDKVf7-Wtyi-Hgq-Keu-Uzwst-MQx5-Slyc5-XHe-VRI9-Y74.png",
+    "player_name": "Zakir Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All_rounder",
+    "rating": 7.5,
+    "batting_style": "Right_hand bat",
+    "bowling_style": "Right_arm medium pace",
+    "price": "BDT 2,500,000"
+  }
+]
